@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "${modid}",
+    "name": "No Animations",
+    "description": "Tắt animation và hiệu ứng trong game, có thể tuỳ chỉnh từng mục. / Disable game animations and effects, fully configurable.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/Deocsten/NoAnimations",
+    "updateUrl": "",
+    "authorList": [
+      "Karot"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
